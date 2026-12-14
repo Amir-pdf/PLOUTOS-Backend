@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-from Ploutos import create_app
+from App import create_app
 
 app = create_app()
 
